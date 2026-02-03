@@ -1,0 +1,8 @@
+---
+- id: "nix-flake-check"
+  name: "nix flake checker"
+  description: "Will run command nix flake check"
+  entry: "nix flake check --no-warn-dirty"
+  language: "unsupported"
+  pass_filenames: false
+  always_run: true
